@@ -46,10 +46,10 @@
   .logo { display: inline-flex; align-items: center; gap: 10px; }
   .logo img { height: 64px; width: auto; }
   .hero-logo { height: 00px; max-width: 100%; width: auto; display: block; margin-bottom: 24px; }
-  nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; font-size: .95rem; }
+  nav ul { list-style: none; display: flex; gap: 16px; margin: 0; padding: 0; font-size: .88rem; white-space: nowrap; }
   nav ul a { color: var(--muted); text-decoration: none; font-weight: 500; }
   nav ul a:hover { color: var(--brand); }
-  @media (max-width: 720px) { nav ul { display: none; } }
+  @media (max-width: 960px) { nav ul { display: none; } }
 
   /* topo */
   header.hero { padding: 72px 0 56px; }
@@ -107,6 +107,17 @@
   .m-should { background: var(--brand-soft); color: var(--brand); }
   .m-could { background: var(--accent-soft); color: var(--accent); }
   .m-wont { background: #f0f1f4; color: #8e95a5; font-weight: 600; }
+
+  /* partes interessadas e histórias */
+  .nv { display: inline-block; font-size: .75rem; font-weight: 600; padding: 3px 8px; border-radius: 6px; width: 66px; text-align: center; }
+  .nv-a { background: var(--brand); color: #fff; }
+  .nv-m { background: #c9cff5; color: var(--ink); }
+  .nv-b { background: #f0f1f4; color: var(--muted); }
+  table.t th.grp { text-align: center; border-left: 1px solid rgba(255,255,255,.25); }
+  table.t td.c, table.t th.c { text-align: center; }
+  .sub-title { font-size: 1.3rem; margin: 32px 0 6px; }
+  .did { color: var(--brand); font-weight: 700; margin-right: 4px; }
+  .out-tag { color: var(--accent); font-weight: 600; }
 
   /* pirâmides */
   .pyramid { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 8px 0 18px; }
@@ -279,9 +290,11 @@
     <a class="logo" href="#topo"><img src="logo/logoAgendaI.png" alt="AgendAI"></a>
     <ul>
       <li><a href="#proposta">Proposta</a></li>
+      <li><a href="#partes-interessadas">Partes Interessadas</a></li>
       <li><a href="#b2c">Valor B2C</a></li>
       <li><a href="#b2b">Valor B2B</a></li>
       <li><a href="#desejos">Desejos</a></li>
+      <li><a href="#historias">Histórias</a></li>
       <li><a href="#casos-de-uso">Casos de Uso</a></li>
       <li><a href="#gestaodoprojeto">Gestão do Projeto</a></li>
       <li><a href="#links">Links</a></li>
@@ -371,6 +384,55 @@
   </div>
 </section>
 
+<!-- PARTES INTERESSADAS -->
+<section id="partes-interessadas">
+  <div class="wrap">
+    <h2>Partes interessadas</h2>
+    <p class="section-intro">Quem é afetado pelo AgendAI ou pode afetá-lo, o que cada um precisa e por quê.</p>
+
+    <h3 class="sub-title">Necessidades e motivações</h3>
+    <div class="table-wrap">
+      <table class="t">
+        <thead><tr><th>Parte interessada</th><th>Nome</th><th>Necessidades (what)</th><th>Motivações (why)</th></tr></thead>
+        <tbody>
+          <tr><td>Chefe</td><td>Xexéo</td><td class="wrap-cell">Produto para melhorar a faculdade</td><td class="wrap-cell">Já foi aluno e quer construir um legado</td></tr>
+          <tr><td>Funcionários</td><td>Equipe de desenvolvimento</td><td class="wrap-cell">Desenvolver um produto para o seu portfólio</td><td class="wrap-cell">Aumentar o CR, melhorar a habilidade de desenvolvimento e ter um projeto no portfólio</td></tr>
+          <tr><td>Cliente</td><td>Alunos</td><td class="wrap-cell">Organizar a rotina e potencializar as tarefas</td><td class="wrap-cell">Aumentar o rendimento na faculdade e fora dela</td></tr>
+          <tr><td>Patrocinadores</td><td>UFRJ</td><td class="wrap-cell">Um sistema para ajudar os seus alunos a se organizarem</td><td class="wrap-cell">Melhor desempenho dos seus alunos</td></tr>
+          <tr><td>Sombra</td><td>Professores</td><td class="wrap-cell">Facilitar a vida dos alunos</td><td class="wrap-cell">Tornar o ensino mais fácil</td></tr>
+          <tr><td>Sombra</td><td>Orientadores</td><td class="wrap-cell">Otimizar a produção dos alunos</td><td class="wrap-cell">Que o aluno tenha mais tempo para se dedicar ao projeto final ou ao laboratório</td></tr>
+          <tr><td>Sombra</td><td>Familiares</td><td class="wrap-cell">Que o filho use melhor o seu tempo</td><td class="wrap-cell">Ter mais tempo com o filho</td></tr>
+          <tr><td>Fonte de dados</td><td>SIGA</td><td class="wrap-cell">Menos reprovações</td><td class="wrap-cell">Ter menos alunos e menos demanda na base de dados</td></tr>
+          <tr><td>Fonte de dados</td><td>Alunos</td><td class="wrap-cell">Organizar a rotina e potencializar as tarefas</td><td class="wrap-cell">Aumentar o rendimento na faculdade e fora dela</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="caption">Os alunos aparecem duas vezes porque têm dois papéis: são os clientes do sistema e também a fonte dos dados de rotina que ele usa.</p>
+
+    <h3 class="sub-title">Classificação e engajamento</h3>
+    <div class="table-wrap">
+      <table class="t">
+        <thead>
+          <tr><th rowspan="2">Nome</th><th class="grp" colspan="2">Poder e influência</th><th class="grp" colspan="3">Poder, legitimidade e urgência</th><th class="c" rowspan="2">Interesse</th><th rowspan="2">Engajamento</th></tr>
+          <tr><th class="c">Poder</th><th class="c">Influência</th><th class="c">Poder</th><th class="c">Legitimidade</th><th class="c">Urgência</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Xexéo</td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td>Lidera</td></tr>
+          <tr><td>Equipe de desenvolvimento</td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td>Lidera</td></tr>
+          <tr><td>Alunos (cliente)</td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td>Apoia</td></tr>
+          <tr><td>UFRJ</td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td>Apoia</td></tr>
+          <tr><td>Professores</td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td>Apoia</td></tr>
+          <tr><td>Orientadores</td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td>Apoia</td></tr>
+          <tr><td>Familiares</td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td>Desconhece</td></tr>
+          <tr><td>SIGA</td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td>Desconhece</td></tr>
+          <tr><td>Alunos (fonte de dados)</td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-a">ALTO</span></td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-b">BAIXO</span></td><td class="c"><span class="nv nv-m">MÉDIO</span></td><td>Apoia</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="caption">O poder é avaliado duas vezes, uma em cada análise. Familiares e SIGA ainda desconhecem o projeto; todos os demais já o apoiam ou lideram.</p>
+  </div>
+</section>
+
 <!-- B2C -->
 <section id="b2c">
   <div class="wrap">
@@ -426,13 +488,13 @@
     <div class="values">
       <div class="value"><h4>Reduz a ansiedade</h4><p>Saber que existe um plano e que nada foi esquecido alivia a sensação de sobrecarga, comum na rotina universitária.</p></div>
       <div class="value"><h4>Bem-estar</h4><p>Ao respeitar o tempo disponível em cada dia e usar técnicas com pausas, como a Pomodoro, o sistema favorece uma rotina mais equilibrada.</p></div>
+      <div class="value"><h4>Valor terapêutico</h4><p>A conversa com o chatbot e o acompanhamento ativo da rotina oferecem ao estudante uma sensação de apoio contínuo diante das demandas da faculdade.</p></div>
     </div>
 
     <div class="group-title"><span class="dot" style="background:var(--l4)"></span>Mudança de vida</div>
     <div class="values">
       <div class="value"><h4>Motivação</h4><p>A IA acompanha o progresso e adapta a abordagem com base no reforço (tarefas concluídas, compromissos cumpridos), ajudando o estudante a manter a constância.</p></div>
       <div class="value"><h4>Autorrealização</h4><p>A proposta declara como objetivo final o desenvolvimento do usuário como profissional. Criar e sustentar uma rotina é uma habilidade que ele leva para além da faculdade.</p></div>
-      <div class="value"><h4>Valor terapêutico</h4><p>A conversa com o chatbot e o acompanhamento ativo da rotina oferecem ao estudante uma sensação de apoio contínuo diante das demandas da faculdade.</p></div>
       <div class="value"><h4>Esperança</h4><p>Para quem nunca conseguiu manter uma rotina, o sistema mostra que é possível se organizar, pois a IA se adapta ao estudante em vez de exigir que ele se adapte a um método rígido.</p></div>
     </div>
 
@@ -529,7 +591,7 @@
 
     <div class="group-title"><span class="dot" style="background:var(--l4)"></span>Individual</div>
     <div class="values">
-      <div class="value"><h4>Redução de ansiedade</h4><p>Para o a instituição de ensino que contrata, é a segurança de oferecer aos alunos um apoio concreto de organização.</p></div>
+      <div class="value"><h4>Redução de ansiedade</h4><p>Para a instituição de ensino que contrata, é a segurança de oferecer aos alunos um apoio concreto de organização.</p></div>
       <div class="value"><h4>Crescimento e desenvolvimento</h4><p>Alinha-se ao objetivo da proposta de contribuir para o desenvolvimento profissional dos estudantes atendidos.</p></div>
     </div>
 
@@ -557,6 +619,17 @@
   <div class="wrap">
     <h2>Desejos</h2>
     <p class="section-intro">Definição dos 5 desejos principais do sistema e a prioridade (MoSCoW) de cada um para os stakeholders do projeto.</p>
+
+    <div class="values">
+      <div class="value"><h4><span class="did">D1</span>Organização via Chatbot</h4><p>O estudante descreve a rotina em uma conversa, e o sistema registra os compromissos e as tarefas.</p></div>
+      <div class="value"><h4><span class="did">D2</span>Geração Inteligente do Plano</h4><p>A IA monta um plano de estudos a partir das provas, dos conteúdos e dos horários livres do estudante.</p></div>
+      <div class="value"><h4><span class="did">D3</span>Execução Guiada da Sessão</h4><p>O sistema conduz cada sessão de estudo com técnicas como a Pomodoro.</p></div>
+      <div class="value"><h4><span class="did">D4</span>Acompanhamento Individual</h4><p>O desempenho do estudante na própria rotina fica registrado e pode ser consultado.</p></div>
+      <div class="value"><h4><span class="did">D5</span>Acompanhamento Externo (Supervisão)</h4><p>Quem apoia o estudante acompanha a rotina de estudos em cada matéria, com o tempo gasto e os planos concluídos.</p></div>
+    </div>
+
+    <h3 class="sub-title">Prioridade para cada parte interessada</h3>
+    <p class="section-intro" style="margin-bottom:16px">MUST: indispensável. SHOULD: importante, mas não indispensável. COULD: desejável. WON'T: não é prioridade para essa parte interessada.</p>
 
     <div class="table-responsive">
       <table>
@@ -649,6 +722,38 @@
       <div class="box"><h3>Para o estudante (B2C)</h3><p>O valor principal está na base funcional da pirâmide (economizar tempo, organizar e reduzir esforço), que sustenta ganhos emocionais, como menos ansiedade, e de mudança de vida, como motivação e autorrealização.</p></div>
       <div class="box"><h3>Para a instituição (B2B)</h3><p>O produto precisa cumprir os requisitos básicos, sobretudo a LGPD. O diferencial está na inovação, na escalabilidade e na facilidade de oferecer apoio de organização a muitos alunos ao mesmo tempo.</p></div>
     </div>
+  </div>
+</section>
+
+<!-- HISTÓRIAS DO USUÁRIO -->
+<section id="historias">
+  <div class="wrap">
+    <h2>Histórias do usuário</h2>
+    <p class="section-intro">Cada história diz quem quer, o que quer e por quê. As duas últimas colunas ligam a história ao desejo que a originou e ao caso de uso que a atende.</p>
+
+    <div class="table-wrap">
+      <table class="t">
+        <thead><tr><th>ID</th><th>Quem</th><th>O que</th><th>Por que</th><th>Desejo</th><th>Caso de uso</th></tr></thead>
+        <tbody>
+          <tr><td>HU01</td><td>Aluno</td><td class="wrap-cell">Definir a ordem de estudo dos conteúdos</td><td class="wrap-cell">Para aumentar o meu rendimento na faculdade</td><td>D2</td><td>UC02</td></tr>
+          <tr><td>HU02</td><td>Aluno</td><td class="wrap-cell">Cadastrar os horários das disciplinas na agenda</td><td class="wrap-cell">Para garantir a execução das minhas tarefas sem conflitos nem atrasos</td><td>D1</td><td>UC01</td></tr>
+          <tr><td>HU03</td><td>Aluno</td><td class="wrap-cell">Adicionar tarefas e compromissos pelo chatbot</td><td class="wrap-cell">Para registrar as informações mais rápido, sem ter que preencher manualmente</td><td>D1</td><td>UC01</td></tr>
+          <tr><td>HU04</td><td>Aluno</td><td class="wrap-cell">Visualizar uma lista diária de tarefas</td><td class="wrap-cell">Para saber o que preciso realizar em cada dia</td><td>D1</td><td>UC01</td></tr>
+          <tr><td>HU05</td><td>Aluno</td><td class="wrap-cell">Iniciar sessões de estudo a partir de um plano</td><td class="wrap-cell">Para usar técnicas de estudo gerenciadas pelo próprio aplicativo e aumentar a chance de cumprir o plano</td><td>D3</td><td>UC03</td></tr>
+          <tr><td>HU06</td><td>Aluno</td><td class="wrap-cell">Ter as tarefas organizadas por prazo, urgência, prioridade e tempo estimado</td><td class="wrap-cell">Para identificar o que devo fazer primeiro</td><td>D1</td><td>UC01</td></tr>
+          <tr><td>HU07</td><td>Aluno</td><td class="wrap-cell">Marcar tarefas como concluídas ou pendentes</td><td class="wrap-cell">Para acompanhar o meu progresso e manter o planejamento atualizado</td><td>D4</td><td>UC03, UC04</td></tr>
+          <tr><td>HU08</td><td>Aluno</td><td class="wrap-cell">Visualizar o progresso e o histórico de execução</td><td class="wrap-cell">Para entender os meus hábitos e perceber onde preciso ajustar a rotina</td><td>D4</td><td>UC04</td></tr>
+          <tr><td>HU09</td><td>Aluno</td><td class="wrap-cell">Que a IA considere os meus horários disponíveis ao distribuir as tarefas</td><td class="wrap-cell">Para receber um plano possível de cumprir dentro da minha rotina</td><td>D2</td><td>UC02</td></tr>
+          <tr><td>HU10</td><td>Aluno</td><td class="wrap-cell">Que a IA adapte as sugestões às minhas preferências e ao meu histórico de tarefas concluídas</td><td class="wrap-cell">Para receber recomendações mais adequadas ao meu comportamento e às minhas necessidades</td><td>D3</td><td>UC03</td></tr>
+          <tr><td>HU11</td><td>Aluno</td><td class="wrap-cell">Informar a data de uma prova ou avaliação e os conteúdos cobrados</td><td class="wrap-cell">Para organizar a preparação com antecedência</td><td>D2</td><td>UC02</td></tr>
+          <tr><td>HU12</td><td>Familiar</td><td class="wrap-cell">Acompanhar a capacidade do aluno (filho) de concluir a rotina proposta</td><td class="wrap-cell">Para prestar auxílio, caso necessário</td><td>D5</td><td><span class="out-tag">Fora desta versão</span></td></tr>
+          <tr><td>HU13</td><td>UFRJ</td><td class="wrap-cell">Acompanhar a rotina de estudos dos alunos em cada matéria</td><td class="wrap-cell">Para tomar decisões sobre as matérias (muito difícil ou muito fácil, por exemplo)</td><td>D5</td><td><span class="out-tag">Fora desta versão</span></td></tr>
+          <tr><td>HU14</td><td>Professor</td><td class="wrap-cell">Acompanhar a rotina de estudos dos alunos na minha matéria</td><td class="wrap-cell">Para gerenciar melhor a quantidade e a qualidade do conteúdo passado</td><td>D5</td><td><span class="out-tag">Fora desta versão</span></td></tr>
+          <tr><td>HU15</td><td>SIGA</td><td class="wrap-cell">Integração com a plataforma</td><td class="wrap-cell">Para ter mais controle sobre as grades e os planos e uma melhor noção da carga horária</td><td>D2</td><td><span class="out-tag">Fora desta versão</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="caption">As histórias HU12 a HU15 dependem do acompanhamento externo (D5) ou da integração com o SIGA, que ficaram fora do escopo desta versão (ver Gestão do Projeto).</p>
   </div>
 </section>
 
@@ -851,7 +956,7 @@
       <h3><span class="num">01</span>Descrição do escopo</h3>
       <div class="proposal">
         <p><b>Objetivo.</b> Entregar a primeira versão (MVP) do AgendAI, uma aplicação web responsiva em que o estudante cadastra compromissos e tarefas, recebe uma lista diária priorizada, conversa com um assistente de IA, gera um plano de revisão para suas provas e estuda em sessões que se adaptam ao seu comportamento.</p>
-        <p><b>Produto final.</b> Sistema implantado em nuvem, validado em um piloto com estudantes da UFRJ, acompanhado de manual de uso e aceito formalmente pelo professor da disciplina, que atua como patrocinador do projeto.</p>
+        <p><b>Produto final.</b> Sistema implantado em nuvem, validado em um piloto com estudantes da UFRJ, acompanhado de manual de uso e aceito formalmente pelo professor da disciplina, que atua como chefe do projeto.</p>
         <p><b>Duração e equipe.</b> 47 dias úteis (cerca de 9 semanas e meia), já incluindo 6 dias de reserva de prazo para o pior cenário, com uma equipe de quatro pessoas.</p>
       </div>
 
@@ -1004,7 +1109,7 @@
         <p><b>Preparação para o pior cenário.</b> Pela definição do método do caminho crítico, as atividades críticas sempre têm folga zero. Para protegê-las, inserimos dois blocos de folga explícitos (reservas de prazo) nos pontos de maior risco, e a homologação passou de 4 para 6 dias.</p>
         <ul style="margin:10px 0 0; padding-left:20px">
           <li><b>R1, 3 dias, antes da integração:</b> é onde convergem as três frentes mais incertas (chatbot com IA, plano de revisão e sessões adaptativas). Um atraso de até 3 dias em qualquer uma delas, somado à folga própria de H e I, não empurra a homologação.</li>
-          <li><b>K, 6 dias:</b> a integração ganhou 2 dias de homologação com o professor (patrocinador) e o GP, para validar cada critério de aceitação antes do piloto.</li>
+          <li><b>K, 6 dias:</b> a integração ganhou 2 dias de homologação com o professor (chefe do projeto) e o GP, para validar cada critério de aceitação antes do piloto.</li>
           <li><b>R2, 3 dias, depois do piloto:</b> reserva para corrigir o que os estudantes encontrarem, sem comprometer a implantação nem a entrega.</li>
         </ul>
         <p style="margin-top:10px">As reservas não têm trabalho planejado. Se não forem usadas, a equipe adianta as atividades seguintes; se forem consumidas, a data final de entrega (dia 47) continua valendo.</p>
@@ -1244,7 +1349,10 @@
     const crit = (s.crit || s.res) && (t.crit || t.res) && s.ef === t.es;
     const mx = (x1 + x2) / 2;
     el('path', {
-      d: `M${x1} ${y1} C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}`, fill: 'none',
+      // H → R1 contorna o nó I por baixo e entra em R1 pela base
+      d: pid === 'H'
+        ? `M${x1} ${y1} H${pt.x + W / 2 - 20} Q${pt.x + W / 2} ${y1} ${pt.x + W / 2} ${y1 - 20} V${pt.y + H + 2}`
+        : `M${x1} ${y1} C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}`, fill: 'none',
       stroke: crit ? ORANGE : '#9aa1b0', 'stroke-width': crit ? 2.5 : 1.5,
       'marker-end': `url(#${crit ? 'arrC' : 'arrN'})`
     }, net);

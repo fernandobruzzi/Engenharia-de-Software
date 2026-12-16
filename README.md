@@ -19,14 +19,16 @@ Assistente de rotina com inteligência artificial que agenda, planeja e se adapt
 
 ## Sobre este repositório
 
-Este repositório reúne os artefatos do Trabalho 1 da disciplina. Nesta primeira entrega, ele contém a proposta inicial informal do sistema e a análise do valor entregue segundo as pirâmides de valor B2C e B2B (Bain & Company). Ao longo do curso, novos artefatos serão acrescentados, como as histórias de usuário.
+Este repositório reúne os artefatos do projeto da disciplina: a proposta inicial informal, as partes interessadas e seus desejos, a análise de valor segundo as pirâmides B2C e B2B (Bain & Company), as histórias do usuário, os casos de uso e a gestão do projeto. O relatório final consolida tudo em um único PDF.
 
 ## Estrutura
 
 | Caminho | Conteúdo |
 |---|---|
 | `README.md` | Este arquivo, com a explicação do projeto e os links |
-| `docs/index.html` | Página publicada no GitHub Pages com a proposta e a análise de valor |
+| `index.html` | Página publicada no GitHub Pages com todos os artefatos |
+| `relatorio/` | Relatório final em PDF e o HTML que o gera |
+| `logo/` | Logotipos do projeto |
 
 ## Proposta inicial informal
 
